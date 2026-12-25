@@ -10,10 +10,10 @@ EpiWeeks provides reliable week calculations validated against CDC reference dat
 
 <!-- start badges -->
 
-[![Release Status](https://img.shields.io/badge/release-pass-success)][release] [![Coverage Status](https://img.shields.io/badge/coverage-100%25-success)][coverage] [![PyPI Downloads](https://static.pepy.tech/badge/epiweeks)][downloads] [![PyPI Version](https://img.shields.io/pypi/v/epiweeks)][pypi-version] [![Conda Version](https://img.shields.io/conda/vn/bioconda/epiweeks)][conda-version] [![Package License](https://img.shields.io/github/license/dralshehri/epiweeks)][license] [![Package DOI](https://img.shields.io/badge/doi-10.5281%2Fzenodo.18171641-blue)][doi]
+[![Release Status](https://img.shields.io/github/actions/workflow/status/dralshehri/epiweeks/pypi-release.yml?label=release)][release] [![Checks Status](https://img.shields.io/github/actions/workflow/status/dralshehri/epiweeks/code-checks.yml?branch=main&label=checks)][checks] [![PyPI Downloads](https://static.pepy.tech/badge/epiweeks)][downloads] [![PyPI Version](https://img.shields.io/pypi/v/epiweeks)][pypi-version] [![Conda Version](https://img.shields.io/conda/vn/bioconda/epiweeks)][conda-version] [![Package License](https://img.shields.io/github/license/dralshehri/epiweeks)][license] [![Package DOI](https://img.shields.io/badge/doi-10.5281%2Fzenodo.18171641-blue)][doi]
 
 [release]: https://github.com/dralshehri/epiweeks/releases/latest
-[coverage]: https://github.com/dralshehri/epiweeks/releases/latest
+[checks]: https://github.com/dralshehri/epiweeks/actions/workflows/code-checks.yml
 [downloads]: https://pepy.tech/project/epiweeks
 [pypi-version]: https://pypi.python.org/pypi/epiweeks
 [conda-version]: https://anaconda.org/bioconda/epiweeks
