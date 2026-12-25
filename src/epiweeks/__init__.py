@@ -7,6 +7,7 @@ https://github.com/dralshehri/epiweeks
 
 from collections.abc import Iterator
 from datetime import date, timedelta
+from typing import Self
 
 __all__ = ["Week", "Year"]
 
@@ -91,7 +92,7 @@ class Week:
         other_week = other.weektuple()
         return 0 if self_week == other_week else 1 if self_week > other_week else -1
 
-    def __add__(self, other: int) -> "Week":
+    def __add__(self, other: int) -> Self:
         if not isinstance(other, int):
             other_type = type(other).__name__
             message = f"Second operand must be 'int': {other_type}"
@@ -99,7 +100,7 @@ class Week:
         new_date = self.startdate() + timedelta(weeks=other)
         return self.__class__.fromdate(new_date, self._system)
 
-    def __sub__(self, other: int) -> "Week":
+    def __sub__(self, other: int) -> Self:
         if not isinstance(other, int):
             other_type = type(other).__name__
             message = f"Second operand must be 'int': {other_type}"
@@ -114,7 +115,7 @@ class Week:
         return other in self.iterdates()
 
     @classmethod
-    def fromdate(cls, date_object: date, system: str = "cdc") -> "Week":
+    def fromdate(cls, date_object: date, system: str = "cdc") -> Self:
         """Construct Week object from a date.
 
         Args:
@@ -144,7 +145,7 @@ class Week:
     @classmethod
     def fromstring(
         cls, week_string: str, system: str = "cdc", *, validate: bool = True
-    ) -> "Week":
+    ) -> Self:
         """Construct Week object from a formatted string.
 
         Args:
@@ -162,7 +163,7 @@ class Week:
         return cls(year, week, system, validate=validate)
 
     @classmethod
-    def thisweek(cls, system: str = "cdc") -> "Week":
+    def thisweek(cls, system: str = "cdc") -> Self:
         """Construct Week object from current date.
 
         Args:
@@ -262,7 +263,7 @@ class Year:
         return hash((self._year, self._system))
 
     @classmethod
-    def thisyear(cls, system: str = "cdc") -> "Year":
+    def thisyear(cls, system: str = "cdc") -> Self:
         """Construct Year object from current date.
 
         Args:
