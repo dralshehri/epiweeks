@@ -25,4 +25,5 @@ version: 2.4.0
 date-released: 2026-01-07
 license: MIT
 doi: 10.5281/zenodo.18171641
+url: 'https://epiweeks.com'
 repository-code: 'https://github.com/dralshehri/epiweeks'

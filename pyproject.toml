@@ -37,6 +37,7 @@ classifiers = [
 ]
 
 [project.urls]
+Homepage = "https://epiweeks.com"
 Repository = "https://github.com/dralshehri/epiweeks"
 Issues = "https://github.com/dralshehri/epiweeks/issues"
 Changelog = "https://github.com/dralshehri/epiweeks/blob/main/CHANGELOG.md"

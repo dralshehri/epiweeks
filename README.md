@@ -6,6 +6,8 @@ A Python package for accurate epidemiological weeks calculation using the US CDC
 
 EpiWeeks provides reliable week calculations validated against CDC reference data, essential for disease surveillance, public health reporting, and epidemiological research.
 
+To look up epi weeks without writing code, use the companion site [epiweeks.com](https://epiweeks.com): a date calculator, a week calendar for every year, and printable PDF calendars.
+
 <!-- end description -->
 
 <!-- start badges -->
