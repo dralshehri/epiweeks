@@ -149,10 +149,7 @@ from epiweeks import Year
 for week in Year(2018).iterweeks():
     day = week.enddate().day
     month_name = week.enddate().strftime("%b")
-    row = [
-        week.week,
-        day if day // 8 else " ".join([month_name, str(day)])
-    ]
+    row = [week.week, day if day // 8 else " ".join([month_name, str(day)])]
     print(row)
 
 # [1, 'Jan 6']
@@ -180,7 +177,7 @@ for week in Year(2016).iterweeks():
         week.week,
         week.startdate().strftime("%b"),
         *[d.day for d in week.iterdates()],
-        week.enddate().strftime("%b")
+        week.enddate().strftime("%b"),
     ]
     print(row)
 
