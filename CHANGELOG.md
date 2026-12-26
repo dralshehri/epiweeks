@@ -6,7 +6,7 @@ This project follows [PEP 440](https://peps.python.org/pep-0440/) semantic versi
 - **MINOR** (e.g., `2.3.0` → `2.4.0`) — New features that are backward compatible
 - **PATCH** (e.g., `2.3.0` → `2.3.1`) — Bug fixes and small improvements
 
-## Unreleased
+## 2.5.0 - 2026-12-26
 
 - Dropped support for Python 3.10, and added support for Python 3.15
 - Improved type hints of constructors and operators to return the subclass type
